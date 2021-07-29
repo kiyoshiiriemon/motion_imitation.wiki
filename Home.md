@@ -9,3 +9,9 @@ $ pip install --upgrade pip
 $ pip install -r requirements.txt
 $ pip install filterpy
 ```
+
+# run with real robot
+Gamepad: logicool F710
+```
+$ python motion_imitation/examples/whole_body_controller_example.py --use_real_robot=1 --max_time_secs=100 --use_gamepad=1
+```
