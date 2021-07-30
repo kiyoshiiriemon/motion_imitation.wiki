@@ -10,6 +10,15 @@ $ pip install -r requirements.txt
 $ pip install filterpy
 ```
 
+# build sdk and set path
+```
+$ cd third_party/unitree_legged_sdk/
+$ cmake -Bbuild build
+$ cmake --build build
+$ export PYTHONPATH=~/motion_imitation/third_party/unitree_legged_sdk/build
+```
+
+
 # run with real robot
 Gamepad: logicool F710
 ```
