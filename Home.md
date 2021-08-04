@@ -18,6 +18,13 @@ $ cmake --build build
 $ export PYTHONPATH=~/motion_imitation/third_party/unitree_legged_sdk/build
 ```
 
+# add the following lines to /etc/security/limits.conf
+```
+<username> soft memlock unlimited
+<username> hard memlock unlimited
+<username> soft nice eip
+<username> hard nice eip
+```
 
 # run with real robot
 Gamepad: logicool F710
